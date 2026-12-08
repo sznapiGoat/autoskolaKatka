@@ -76,6 +76,11 @@ export default function Zasady() {
             který jen doručí zprávu do mé schránky. Nikomu dalšímu údaje nepředávám a neprodávám.
           </p>
           <p>Písma webu jsou uložená přímo na tomto serveru, při načtení stránky se nic neposílá Googlu.</p>
+          <p>
+            Návštěvnost webu měřím službou Vercel Web Analytics (Vercel Inc., USA). Nepoužívá cookies, neukládá
+            nic do vašeho zařízení a nesleduje vás napříč weby. Vidím jen souhrnná čísla, například kolik lidí
+            navštívilo kterou stránku nebo kliklo na telefon, ne kdo to byl.
+          </p>
         </Clanek>
         <Clanek title="Vaše práva">
           <p>

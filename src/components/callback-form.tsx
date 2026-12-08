@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { track } from "@vercel/analytics";
 import { useState, type FormEvent } from "react";
 import { site } from "@/lib/site";
 
@@ -37,6 +38,7 @@ export function CallbackForm() {
         }),
       });
       if (!res.ok) throw new Error();
+      track("Formulář odeslán", { kurz: String(fd.get("kurz") ?? "") });
       setStav("odeslano");
     } catch {
       setStav("chyba");
