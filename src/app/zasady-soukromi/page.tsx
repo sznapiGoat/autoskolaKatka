@@ -77,7 +77,7 @@ export default function Zasady() {
           </p>
           <p>Písma webu jsou uložená přímo na tomto serveru, při načtení stránky se nic neposílá Googlu.</p>
           <p>
-            Návštěvnost webu měřím službou Vercel Web Analytics (Vercel Inc., USA). Nepoužívá cookies, neukládá
+            Návštěvnost webu měřím službami Vercel Web Analytics (Vercel Inc., USA) a Umami (Umami Software, Inc.). Ani jedna nepoužívá cookies, neukládá
             nic do vašeho zařízení a nesleduje vás napříč weby. Vidím jen souhrnná čísla, například kolik lidí
             navštívilo kterou stránku nebo kliklo na telefon, ne kdo to byl.
           </p>
