@@ -5,7 +5,7 @@ import { Analytics as VercelAnalytics } from "@vercel/analytics/next";
 import { track } from "@vercel/analytics";
 import { useEffect } from "react";
 
-const UMAMI_ID = process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID;
+const UMAMI_ID = "d6ecc46a-9ea2-40f4-981f-f080b3ef9436";
 
 declare global {
   interface Window {
@@ -43,9 +43,7 @@ export function Analytics() {
   return (
     <>
       <VercelAnalytics />
-      {UMAMI_ID && (
-        <Script src="https://cloud.umami.is/script.js" data-website-id={UMAMI_ID} strategy="afterInteractive" />
-      )}
+      <Script src="https://cloud.umami.is/script.js" data-website-id={UMAMI_ID} strategy="afterInteractive" />
     </>
   );
 }
