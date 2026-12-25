@@ -71,7 +71,7 @@ export function Footer() {
       <div className="mx-auto mt-16 flex max-w-6xl flex-wrap items-center justify-between gap-3 border-t border-white/10 px-4 pt-6 text-[12.5px] text-white/50 sm:px-6">
         <div>
           <p>© Autoškola Katka</p>
-          <p className="mt-0.5 text-[11px] text-white/35">
+          <p className="mt-0.5 text-[12px] text-white/60">
             Provozovatel: {site.owner}, IČO {site.ico}
           </p>
         </div>

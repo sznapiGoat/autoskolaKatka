@@ -44,10 +44,17 @@ const kurzy = [
   },
   {
     href: "/nakladni-auto-a-traktor",
-    label: "Skupiny C, C+E, T",
-    nazev: "Nákladní auto a traktor",
-    pozn: "traktor i bez řidičáku na auto",
-    cena: kc(najdi("ce").cena),
+    label: "Skupiny C, C+E",
+    nazev: "Řidičák na nákladní auto",
+    pozn: `rozšíření na přívěs C+E za ${kc(najdi("ce").cena)}`,
+    cena: kc(najdi("c").cena),
+  },
+  {
+    href: "/nakladni-auto-a-traktor",
+    label: "Skupina T",
+    nazev: "Řidičák na traktor",
+    pozn: `se skupinou B, bez ní ${kc(najdi("t").cena)}`,
+    cena: kc(najdi("t-b").cena),
     od: true,
   },
   {
@@ -133,7 +140,7 @@ export default function Home() {
                     }`}
                   >
                     <span className="font-display text-[16px] leading-none">{s.id}</span>
-                    <span className={`mt-1 text-[10px] ${s.primary ? "opacity-70" : "text-mute"}`}>{s.label}</span>
+                    <span className={`mt-1 text-[12px] ${s.primary ? "opacity-70" : "text-mute"}`}>{s.label}</span>
                   </Link>
                 </li>
               ))}
@@ -187,7 +194,7 @@ export default function Home() {
           {/* Rozcestník jako lístek: název vlevo, cena vpravo, celý řádek je odkaz */}
           <ul className="reveal mt-10 border-t border-line">
             {kurzy.map((k) => (
-              <li key={k.href} className="border-b border-line">
+              <li key={k.nazev} className="border-b border-line">
                 <Link
                   href={k.href}
                   className="group grid gap-x-8 gap-y-2 py-6 transition-colors hover:bg-ink/[0.025] sm:grid-cols-[1fr_auto] sm:items-end sm:px-4 md:py-7"
