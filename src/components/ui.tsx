@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 import { kc, type Kurz } from "@/lib/cenik";
 import { JsonLd, breadcrumbs } from "@/lib/seo";
 import { site } from "@/lib/site";
-import nubira from "../../public/foto/nubira.jpg";
+import autaAutomat from "../../public/foto/auta-automat.jpg";
 
 export function Container({ children, className = "" }: { children: ReactNode; className?: string }) {
   return <div className={`mx-auto max-w-6xl px-4 sm:px-6 ${className}`}>{children}</div>;
@@ -185,11 +185,11 @@ export function CallStrip({ title }: { title?: ReactNode }) {
           </div>
           <div className="relative order-1 min-h-[240px] md:order-2 md:min-h-[380px]">
             <Image
-              src={nubira}
-              alt="Výcvikové auto Autoškoly Katka s telefonním číslem na dveřích"
+              src={autaAutomat}
+              alt="Tmavě modré výcvikové auto Autoškoly Katka s nápisem Automat a telefonním číslem na boku"
               fill
               sizes="(min-width: 768px) 50vw, 100vw"
-              className="object-cover"
+              className="object-cover object-left"
             />
           </div>
         </div>

@@ -5,7 +5,7 @@ import { kc, najdi } from "@/lib/cenik";
 import { reference, rok } from "@/lib/reference";
 import { JsonLd, faqPage } from "@/lib/seo";
 import { site } from "@/lib/site";
-import nubira from "../../public/foto/nubira.jpg";
+import autaSkoda from "../../public/foto/auta-skoda.jpg";
 import ucebna1 from "../../public/foto/ucebna-1.jpg";
 import ucebna2 from "../../public/foto/ucebna-2.jpg";
 
@@ -158,12 +158,12 @@ export default function Home() {
           <div className="rise relative mt-12 md:mt-16" style={{ animationDelay: ".24s" }}>
             <div className="relative aspect-[4/3] overflow-hidden rounded-5xl shadow-lift sm:aspect-[16/9]">
               <Image
-                src={nubira}
-                alt="Modré výcvikové kombi s červeným nápisem Autoškola a telefonním číslem na dveřích"
+                src={autaSkoda}
+                alt="Dvě šedomodrá výcviková auta Škoda s tabulkou Autoškola na střeše a logem Autoškoly Katka na dveřích"
                 fill
                 priority
                 sizes="(min-width: 1152px) 1104px, 100vw"
-                className="object-cover object-[50%_60%]"
+                className="object-cover object-[20%_50%]"
               />
             </div>
             <p className="mt-4 text-[15px] text-ink-soft">

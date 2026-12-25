@@ -15,7 +15,7 @@ export const localBusiness = {
   "@id": `${site.url}/#autoskola`,
   name: site.name,
   url: site.url,
-  image: `${site.url}/foto/nubira.jpg`,
+  image: `${site.url}/foto/auta-skoda.jpg`,
   telephone: site.phoneIntl,
   email: site.email,
   priceRange: "6 000 až 40 000 Kč",

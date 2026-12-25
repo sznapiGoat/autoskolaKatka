@@ -22,6 +22,6 @@ Formulář „zavolejte mi“ odesílá na Formspree (`site.formspree`).
 ## K ověření u klientky
 
 - kdo učí skupiny A, C, C+E a T (dosavadní web uváděl Katku jen u B a kondičních jízd)
-- jestli je Chevrolet Nubira na fotce z roku 2011 pořád výcvikové auto, případně nové fotky
+- nové fotky učebny (současné jsou z roku 2011) a portrét Katky; auta jsou nafocená 12/2026
 - věkové hranice a údaje o zkoušce na stránkách B a motorka (obecná pravidla ze zákona, ne z podkladů)
 - adresa: ARES uvádí Smetanova 18, Chotějovice, 418 04 Světec; musí sedět s Google profilem firmy

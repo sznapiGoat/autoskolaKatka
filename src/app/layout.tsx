@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     type: "website",
     locale: "cs_CZ",
     siteName: site.name,
-    images: [{ url: "/foto/nubira.jpg", width: 1200, height: 900, alt: "Výcvikové auto Autoškoly Katka" }],
+    images: [{ url: "/foto/sdileni.jpg", width: 1200, height: 630, alt: "Výcviková auta Autoškoly Katka" }],
   },
   twitter: { card: "summary_large_image" },
 };
